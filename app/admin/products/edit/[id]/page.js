@@ -36,7 +36,7 @@ export default function EditProductPage({ params }) {
     return (
       <div className="flex flex-col items-center justify-center min-h-[50vh] gap-3">
         <Loader2 className="w-8 h-8 text-rose-500 animate-spin" />
-        <span className="text-xs text-zinc-550 font-medium">Fetching product details...</span>
+        <span className="text-xs text-zinc-600 font-medium">Fetching product details...</span>
       </div>
     );
   }

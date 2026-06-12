@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { 
   ShoppingBag, 
   Receipt, 
-  DollarSign, 
+  IndianRupee, 
   ArrowUpRight,
   Loader2,
   Clock
@@ -50,7 +50,7 @@ export default function DashboardPage() {
     {
       name: 'Total Revenue',
       value: formatRupee(totalRevenue),
-      icon: DollarSign,
+      icon: IndianRupee,
       color: 'bg-green-500/10 text-green-600 border-green-200/30',
       description: 'Accumulated checkout totals',
     },
@@ -155,7 +155,7 @@ export default function DashboardPage() {
                   <th className="px-6 py-3 text-right">Date</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-zinc-100 text-zinc-700 text-xs">
+              <tbody className="divide-y divide-zinc-100 text-zinc-600 text-xs">
                 {recentOrders.map((order) => (
                   <tr key={order._id} className="hover:bg-zinc-50/30 transition-colors">
                     <td className="px-6 py-4 font-mono font-semibold text-zinc-900">

@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { Truck, Loader2, Search, Edit2, Check, X, Clock } from 'lucide-react';
+import { formatRupee } from '@/lib/currency';
 
 export default function OrdersPage() {
   const [orders, setOrders] = useState([]);
@@ -174,7 +175,7 @@ export default function OrdersPage() {
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search by ID, name, email or tracking..."
-            className="w-full pl-10 pr-4 py-2 bg-white border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/10 focus:border-rose-600 text-xs transition-all"
+            className="w-full pl-10 pr-4 py-2 bg-white border border-zinc-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-600 text-xs text-zinc-900 placeholder:text-zinc-400 font-medium transition-all"
           />
         </div>
       </div>
@@ -183,13 +184,13 @@ export default function OrdersPage() {
       {loading ? (
         <div className="p-16 flex flex-col items-center justify-center gap-2 bg-white rounded-2xl border border-zinc-100 shadow-sm">
           <Loader2 className="w-8 h-8 text-rose-500 animate-spin" />
-          <span className="text-xs text-zinc-550 font-medium">Loading customer orders...</span>
+          <span className="text-xs text-zinc-600 font-medium">Loading customer orders...</span>
         </div>
       ) : filteredOrders.length === 0 ? (
         <div className="flex flex-col items-center justify-center p-12 bg-white rounded-2xl border border-zinc-200 text-center">
           <Truck className="w-12 h-12 text-zinc-400 mb-4" />
-          <h3 className="text-base font-semibold text-zinc-700">No Orders Found</h3>
-          <p className="text-zinc-405 text-xs mt-1">There are no orders matching your current filters.</p>
+          <h3 className="text-base font-semibold text-zinc-600">No Orders Found</h3>
+          <p className="text-zinc-400 text-xs mt-1">There are no orders matching your current filters.</p>
         </div>
       ) : (
         <div className="space-y-4">
@@ -231,7 +232,7 @@ export default function OrdersPage() {
                   </select>
 
                   <span className="font-bold text-zinc-900 text-xs pl-2">
-                    ${parseFloat(order.totalPrice).toFixed(2)}
+                    {formatRupee(order.totalPrice)}
                   </span>
                 </div>
               </div>
@@ -266,7 +267,7 @@ export default function OrdersPage() {
                         value={tempTrackingNumber}
                         onChange={(e) => setTempTrackingNumber(e.target.value)}
                         placeholder="e.g. TRK123456"
-                        className="flex-1 bg-zinc-50 border border-zinc-200 rounded-lg px-2.5 py-1.5 text-xs text-zinc-800 focus:outline-none focus:border-rose-500"
+                        className="flex-1 bg-zinc-50 border border-zinc-300 rounded-lg px-2.5 py-1.5 text-xs text-zinc-900 placeholder:text-zinc-400 focus:outline-none focus:border-rose-500 focus:ring-2 focus:ring-rose-500/20 focus:bg-white font-medium"
                       />
                       <button
                         onClick={() => saveTrackingNumber(order._id)}
@@ -317,7 +318,7 @@ export default function OrdersPage() {
                       <th className="px-4 py-2 text-right">Total</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-zinc-100 text-zinc-700">
+                  <tbody className="divide-y divide-zinc-100 text-zinc-600">
                     {order.items?.map((item, index) => (
                       <tr key={index}>
                         <td className="px-4 py-2 font-semibold text-zinc-850">
@@ -327,10 +328,10 @@ export default function OrdersPage() {
                           x{item.quantity}
                         </td>
                         <td className="px-4 py-2 text-right text-zinc-500">
-                          ${parseFloat(item.price).toFixed(2)}
+                          {formatRupee(item.price)}
                         </td>
                         <td className="px-4 py-2 text-right font-semibold text-zinc-900">
-                          ${parseFloat(item.price * item.quantity).toFixed(2)}
+                          {formatRupee(item.price * item.quantity)}
                         </td>
                       </tr>
                     ))}

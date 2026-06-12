@@ -97,7 +97,7 @@ export default function ProductsPage() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search products by title or slug..."
-              className="w-full pl-10 pr-4 py-2.5 bg-white border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/10 focus:border-rose-600 text-xs transition-all"
+              className="w-full pl-10 pr-4 py-2.5 bg-white border border-zinc-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-600 text-xs text-zinc-900 placeholder:text-zinc-400 font-medium transition-all"
             />
           </div>
 
@@ -109,7 +109,7 @@ export default function ProductsPage() {
             <select
               value={selectedCategory}
               onChange={(e) => setSelectedCategory(e.target.value)}
-              className="w-full pl-9 pr-8 py-2.5 bg-white border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/10 focus:border-rose-600 text-xs transition-all appearance-none cursor-pointer font-semibold text-zinc-650"
+              className="w-full pl-9 pr-8 py-2.5 bg-white border border-zinc-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-600 text-xs transition-all appearance-none cursor-pointer font-bold text-zinc-800"
             >
               <option value="">All Categories</option>
               {categories.map((cat) => (
@@ -135,7 +135,7 @@ export default function ProductsPage() {
       {loading ? (
         <div className="p-16 flex flex-col items-center justify-center gap-2 bg-white rounded-2xl border border-zinc-100 shadow-sm">
           <Loader2 className="w-8 h-8 text-rose-500 animate-spin" />
-          <span className="text-xs text-zinc-550 font-medium">Loading catalog items...</span>
+          <span className="text-xs text-zinc-600 font-medium">Loading catalog items...</span>
         </div>
       ) : (
         <ProductTable products={filteredProducts} onDelete={handleDelete} />

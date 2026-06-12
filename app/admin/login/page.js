@@ -52,7 +52,7 @@ export default function LoginPage() {
             <Scissors className="w-5 h-5 text-rose-450" />
           </div>
           <h2 className="text-lg font-bold text-white tracking-wider">YarnlyKnots</h2>
-          <p className="text-zinc-550 text-[10px] mt-1 font-semibold uppercase tracking-widest">Admin Control Login</p>
+          <p className="text-zinc-600 text-[10px] mt-1 font-semibold uppercase tracking-widest">Admin Control Login</p>
         </div>
 
         {error && (

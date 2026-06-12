@@ -154,19 +154,19 @@ export default function CategoriesPage() {
 
           <form onSubmit={handleSubmit} className="space-y-4">
             <div>
-              <label className="block text-[9px] font-bold text-zinc-550 mb-1.5 uppercase">Category Name</label>
+              <label className="block text-[9px] font-extrabold text-zinc-700 tracking-wider mb-1.5 uppercase">Category Name</label>
               <input
                 type="text"
                 required
                 value={name}
                 onChange={(e) => handleNameChange(e.target.value)}
                 placeholder="e.g., Keychains"
-                className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/10 focus:border-rose-600 text-xs transition-all"
+                className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-600 focus:bg-white text-xs text-zinc-900 placeholder:text-zinc-400 font-medium transition-all"
               />
             </div>
 
             <div>
-              <label className="block text-[9px] font-bold text-zinc-550 mb-1.5 uppercase">Slug (URL path)</label>
+              <label className="block text-[9px] font-extrabold text-zinc-700 tracking-wider mb-1.5 uppercase">Slug (URL path)</label>
               <input
                 type="text"
                 value={slug}
@@ -175,7 +175,7 @@ export default function CategoriesPage() {
                   setIsSlugEdited(true);
                 }}
                 placeholder="e.g., keychains"
-                className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/10 focus:border-rose-600 text-xs transition-all font-mono"
+                className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-600 focus:bg-white text-xs text-zinc-900 placeholder:text-zinc-400 font-medium transition-all font-mono"
               />
             </div>
 
@@ -235,7 +235,7 @@ export default function CategoriesPage() {
                     <th className="px-6 py-3 text-right">Actions</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-zinc-100 text-zinc-700 text-xs">
+                <tbody className="divide-y divide-zinc-100 text-zinc-600 text-xs">
                   {categories.map((cat) => (
                     <tr key={cat._id} className="hover:bg-zinc-50/30 transition-colors">
                       <td className="px-6 py-4 font-bold text-zinc-900">{cat.name}</td>

@@ -7,7 +7,7 @@ export default function ProductTable({ products, onDelete }) {
     return (
       <div className="flex flex-col items-center justify-center p-12 bg-white rounded-2xl border border-zinc-200">
         <AlertCircle className="w-12 h-12 text-zinc-400 mb-4" />
-        <h3 className="text-base font-semibold text-zinc-700">No Products Found</h3>
+        <h3 className="text-base font-semibold text-zinc-600">No Products Found</h3>
         <p className="text-zinc-400 text-xs mt-1">Get started by creating your first crochet product.</p>
       </div>
     );
@@ -25,7 +25,7 @@ export default function ProductTable({ products, onDelete }) {
             <th className="px-6 py-4 text-right">Actions</th>
           </tr>
         </thead>
-        <tbody className="divide-y divide-zinc-100 text-zinc-700 text-xs">
+        <tbody className="divide-y divide-zinc-100 text-zinc-600 text-xs">
           {products.map((product) => {
             const hasImages = product.images && product.images.length > 0;
             const primaryImage = hasImages ? product.images[0] : null;

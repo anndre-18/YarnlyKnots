@@ -87,7 +87,7 @@ export default function ProfilePage() {
     return (
       <div className="flex flex-col items-center justify-center min-h-[50vh] gap-3">
         <Loader2 className="w-8 h-8 text-rose-500 animate-spin" />
-        <span className="text-xs text-zinc-550 font-medium">Loading profile settings...</span>
+        <span className="text-xs text-zinc-600 font-medium">Loading profile settings...</span>
       </div>
     );
   }
@@ -114,7 +114,7 @@ export default function ProfilePage() {
         <form onSubmit={handleSubmit} className="space-y-6">
           {/* Email Address */}
           <div>
-            <label className="block text-[9px] font-bold text-zinc-550 mb-2 uppercase tracking-wider">Email Address</label>
+            <label className="block text-[9px] font-extrabold text-zinc-700 mb-2 uppercase tracking-widest">Email Address</label>
             <div className="relative">
               <span className="absolute inset-y-0 left-0 pl-3.5 flex items-center text-zinc-400">
                 <Mail className="w-4 h-4" />
@@ -125,7 +125,7 @@ export default function ProfilePage() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="admin@yarnlyknots.com"
-                className="w-full bg-zinc-50 border border-zinc-200 rounded-xl py-2.5 pl-10 pr-4 text-xs text-zinc-800 focus:outline-none focus:border-rose-600 focus:ring-1 focus:ring-rose-600/30 transition-all font-medium"
+                className="w-full bg-zinc-50 border border-zinc-300 rounded-xl py-2.5 pl-10 pr-4 text-xs text-zinc-900 placeholder:text-zinc-400 focus:outline-none focus:border-rose-600 focus:ring-2 focus:ring-rose-500/20 focus:bg-white transition-all font-medium"
               />
             </div>
           </div>
@@ -136,12 +136,12 @@ export default function ProfilePage() {
           <div className="space-y-4">
             <div>
               <h4 className="text-[10px] font-bold text-zinc-800 uppercase tracking-wider mb-1">Change Account Password</h4>
-              <p className="text-zinc-450 text-[10px]">Leave these fields blank if you do not wish to update your password.</p>
+              <p className="text-zinc-400 text-[10px]">Leave these fields blank if you do not wish to update your password.</p>
             </div>
 
             {/* Current Password */}
             <div>
-              <label className="block text-[9px] font-bold text-zinc-555 mb-2 uppercase tracking-wider">Current Password</label>
+              <label className="block text-[9px] font-extrabold text-zinc-700 mb-2 uppercase tracking-widest">Current Password</label>
               <div className="relative">
                 <span className="absolute inset-y-0 left-0 pl-3.5 flex items-center text-zinc-400">
                   <Lock className="w-4 h-4" />
@@ -151,7 +151,7 @@ export default function ProfilePage() {
                   value={currentPassword}
                   onChange={(e) => setCurrentPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="w-full bg-zinc-50 border border-zinc-200 rounded-xl py-2.5 pl-10 pr-4 text-xs text-zinc-800 focus:outline-none focus:border-rose-600 focus:ring-1 focus:ring-rose-600/30 transition-all font-medium"
+                  className="w-full bg-zinc-50 border border-zinc-300 rounded-xl py-2.5 pl-10 pr-4 text-xs text-zinc-900 placeholder:text-zinc-400 focus:outline-none focus:border-rose-600 focus:ring-2 focus:ring-rose-500/20 focus:bg-white transition-all font-medium"
                 />
               </div>
             </div>
@@ -159,7 +159,7 @@ export default function ProfilePage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {/* New Password */}
               <div>
-                <label className="block text-[9px] font-bold text-zinc-555 mb-2 uppercase tracking-wider">New Password</label>
+                <label className="block text-[9px] font-extrabold text-zinc-700 mb-2 uppercase tracking-widest">New Password</label>
                 <div className="relative">
                   <span className="absolute inset-y-0 left-0 pl-3.5 flex items-center text-zinc-400">
                     <Lock className="w-4 h-4" />
@@ -169,14 +169,14 @@ export default function ProfilePage() {
                     value={newPassword}
                     onChange={(e) => setNewPassword(e.target.value)}
                     placeholder="••••••••"
-                    className="w-full bg-zinc-50 border border-zinc-200 rounded-xl py-2.5 pl-10 pr-4 text-xs text-zinc-800 focus:outline-none focus:border-rose-600 focus:ring-1 focus:ring-rose-600/30 transition-all font-medium"
+                    className="w-full bg-zinc-50 border border-zinc-300 rounded-xl py-2.5 pl-10 pr-4 text-xs text-zinc-900 placeholder:text-zinc-400 focus:outline-none focus:border-rose-600 focus:ring-2 focus:ring-rose-500/20 focus:bg-white transition-all font-medium"
                   />
                 </div>
               </div>
 
               {/* Confirm New Password */}
               <div>
-                <label className="block text-[9px] font-bold text-zinc-555 mb-2 uppercase tracking-wider">Confirm New Password</label>
+                <label className="block text-[9px] font-extrabold text-zinc-700 mb-2 uppercase tracking-widest">Confirm New Password</label>
                 <div className="relative">
                   <span className="absolute inset-y-0 left-0 pl-3.5 flex items-center text-zinc-400">
                     <Lock className="w-4 h-4" />
@@ -186,7 +186,7 @@ export default function ProfilePage() {
                     value={confirmPassword}
                     onChange={(e) => setConfirmPassword(e.target.value)}
                     placeholder="••••••••"
-                    className="w-full bg-zinc-50 border border-zinc-200 rounded-xl py-2.5 pl-10 pr-4 text-xs text-zinc-800 focus:outline-none focus:border-rose-600 focus:ring-1 focus:ring-rose-600/30 transition-all font-medium"
+                    className="w-full bg-zinc-50 border border-zinc-300 rounded-xl py-2.5 pl-10 pr-4 text-xs text-zinc-900 placeholder:text-zinc-400 focus:outline-none focus:border-rose-600 focus:ring-2 focus:ring-rose-500/20 focus:bg-white transition-all font-medium"
                   />
                 </div>
               </div>

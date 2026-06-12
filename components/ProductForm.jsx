@@ -154,38 +154,38 @@ export default function ProductForm({ initialData = null, isEdit = false }) {
         <div className="md:col-span-2 space-y-5 bg-white p-6 rounded-2xl border border-zinc-100 shadow-sm">
           {/* Title */}
           <div>
-            <label className="block text-xs font-semibold text-zinc-550 mb-1.5">Product Title</label>
+            <label className="block text-xs font-bold text-zinc-700 mb-1.5">Product Title</label>
             <input
               type="text"
               value={title}
               onChange={(e) => handleTitleChange(e.target.value)}
               placeholder="e.g., Crochet Teddy Bear"
-              className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/10 focus:border-rose-600 text-xs transition-all"
+              className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-600 focus:bg-white text-xs text-zinc-900 placeholder:text-zinc-400 font-medium transition-all"
               required
             />
           </div>
 
           {/* Slug */}
           <div>
-            <label className="block text-xs font-semibold text-zinc-550 mb-1.5">Slug (URL identifier)</label>
+            <label className="block text-xs font-bold text-zinc-700 mb-1.5">Slug (URL identifier)</label>
             <input
               type="text"
               value={slug}
               onChange={(e) => handleSlugChange(e.target.value)}
               placeholder="e.g., crochet-teddy-bear"
-              className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/10 focus:border-rose-600 text-xs transition-all font-mono"
+              className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-600 focus:bg-white text-xs text-zinc-900 placeholder:text-zinc-400 font-medium transition-all font-mono"
             />
           </div>
 
           {/* Description */}
           <div>
-            <label className="block text-xs font-semibold text-zinc-550 mb-1.5">Description</label>
+            <label className="block text-xs font-bold text-zinc-700 mb-1.5">Description</label>
             <textarea
               value={description}
               onChange={(e) => setDescription(e.target.value)}
               placeholder="Write about materials used, sizing, washing instructions, etc."
               rows={5}
-              className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/10 focus:border-rose-600 text-xs transition-all"
+              className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-600 focus:bg-white text-xs text-zinc-900 placeholder:text-zinc-400 font-medium transition-all"
             />
           </div>
         </div>
@@ -195,11 +195,11 @@ export default function ProductForm({ initialData = null, isEdit = false }) {
           <div className="bg-white p-6 rounded-2xl border border-zinc-100 shadow-sm space-y-5">
             {/* Category selection */}
             <div>
-              <label className="block text-xs font-semibold text-zinc-550 mb-1.5">Category</label>
+              <label className="block text-xs font-bold text-zinc-700 mb-1.5">Category</label>
               <select
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
-                className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/10 focus:border-rose-600 text-xs transition-all"
+                className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-600 focus:bg-white text-xs text-zinc-900 font-medium transition-all"
                 required
               >
                 <option value="">Select a category</option>
@@ -213,7 +213,7 @@ export default function ProductForm({ initialData = null, isEdit = false }) {
 
             {/* Price */}
             <div>
-              <label className="block text-xs font-semibold text-zinc-550 mb-1.5">Price ($ USD)</label>
+              <label className="block text-xs font-bold text-zinc-700 mb-1.5">Price (₹ INR)</label>
               <input
                 type="number"
                 step="0.01"
@@ -221,21 +221,21 @@ export default function ProductForm({ initialData = null, isEdit = false }) {
                 value={price}
                 onChange={(e) => setPrice(e.target.value)}
                 placeholder="0.00"
-                className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/10 focus:border-rose-600 text-xs transition-all"
+                className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-600 focus:bg-white text-xs text-zinc-900 placeholder:text-zinc-400 font-medium transition-all"
                 required
               />
             </div>
 
             {/* Stock */}
             <div>
-              <label className="block text-xs font-semibold text-zinc-550 mb-1.5">Stock Quantity</label>
+              <label className="block text-xs font-bold text-zinc-700 mb-1.5">Stock Quantity</label>
               <input
                 type="number"
                 min="0"
                 value={stock}
                 onChange={(e) => setStock(e.target.value)}
                 placeholder="0"
-                className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/10 focus:border-rose-600 text-xs transition-all"
+                className="w-full px-4 py-2.5 bg-zinc-50 border border-zinc-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-600 focus:bg-white text-xs text-zinc-900 placeholder:text-zinc-400 font-medium transition-all"
                 required
               />
             </div>
@@ -247,7 +247,7 @@ export default function ProductForm({ initialData = null, isEdit = false }) {
       <div className="bg-white p-6 rounded-2xl border border-zinc-100 shadow-sm space-y-4">
         <div>
           <h3 className="text-xs font-bold text-zinc-900">Product Images</h3>
-          <p className="text-zinc-550 text-[10px] mt-0.5">Upload one or multiple images showing the product details.</p>
+          <p className="text-zinc-600 text-[10px] mt-0.5">Upload one or multiple images showing the product details.</p>
         </div>
 
         {/* Thumbnail gallery */}
